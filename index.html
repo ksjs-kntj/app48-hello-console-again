@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>app48-hello-console-again</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+    button { padding: 10px 20px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h1>app48-hello-console-again 👋</h1>
+  <p>ボタンを押すとコンソールにメッセージを表示します</p>
+  <button id="helloBtn">実行</button>
+
+  <script>
+    /*---- DOM参照 ---------------------------*/
+    const helloBtnEl = document.getElementById('helloBtn');
+
+    /*---- 4) 表示（コンソールへ） -------------------------------*/
+    const callFunc = () => {
+      console.log("ボタンをクリックするとコンソールにメッセージが表示されるよ！");
+    };
+
+    /*---- 5) イベント登録 ---------------------------------------*/
+    helloBtnEl.addEventListener('click', () => {
+      callFunc();
+    });
+  </script>
+</body>
+</html>
